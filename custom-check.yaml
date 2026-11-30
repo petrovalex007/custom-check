@@ -1,11 +1,10 @@
 payload:
-  - DOMAIN-SUFFIX,2ip.ru
+  - DOMAIN-SUFFIX,2ip.io
   - DOMAIN-SUFFIX,ipapi.is
   - DOMAIN-SUFFIX,browserleaks.com
   - DOMAIN-SUFFIX,dnsleaktest.com
   - DOMAIN-SUFFIX,ifconfig.me
   - DOMAIN-SUFFIX,myip.addr.tools
   - DOMAIN-SUFFIX,myip2.ru
-  - DOMAIN-SUFFIX,autodesk.com
   - DOMAIN-SUFFIX,fapfolder.club
   - DOMAIN-SUFFIX,fap.onl
