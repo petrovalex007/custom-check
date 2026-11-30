@@ -1,6 +1,5 @@
 payload:
   - DOMAIN-SUFFIX,2ip.io
-  - DOMAIN-SUFFIX,ipapi.is
   - DOMAIN-SUFFIX,browserleaks.com
   - DOMAIN-SUFFIX,dnsleaktest.com
   - DOMAIN-SUFFIX,ifconfig.me
