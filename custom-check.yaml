@@ -1,9 +1,17 @@
 payload:
+  - DOMAIN,2ip.io
   - DOMAIN-SUFFIX,2ip.io
+  - DOMAIN,browserleaks.com
   - DOMAIN-SUFFIX,browserleaks.com
+  - DOMAIN,dnsleaktest.com
   - DOMAIN-SUFFIX,dnsleaktest.com
+   - DOMAIN,ifconfig.me
   - DOMAIN-SUFFIX,ifconfig.me
+  - DOMAIN,myip.addr.tools
   - DOMAIN-SUFFIX,myip.addr.tools
+  - DOMAIN,myip2.ru
   - DOMAIN-SUFFIX,myip2.ru
+  - DOMAIN,fapfolder.club
   - DOMAIN-SUFFIX,fapfolder.club
+  - DOMAIN,fap.onl
   - DOMAIN-SUFFIX,fap.onl
