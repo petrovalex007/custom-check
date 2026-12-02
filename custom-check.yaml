@@ -5,7 +5,7 @@ payload:
   - DOMAIN-SUFFIX,browserleaks.com
   - DOMAIN,dnsleaktest.com
   - DOMAIN-SUFFIX,dnsleaktest.com
-   - DOMAIN,ifconfig.me
+  - DOMAIN,ifconfig.me
   - DOMAIN-SUFFIX,ifconfig.me
   - DOMAIN,myip.addr.tools
   - DOMAIN-SUFFIX,myip.addr.tools
